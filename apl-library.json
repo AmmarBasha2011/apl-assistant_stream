@@ -1,0 +1,20 @@
+{
+  "name": "assistant_stream",
+  "package": "assistant-stream",
+  "version": "1.0.0",
+  "title": "مكتبة assistant_stream — مكتبة assistant_stream للغة APL للغة APL",
+  "description": "مكتبة assistant_stream للغة APL. كلمات عربية للغة APL تلف حزمة assistant_stream.",
+  "entry": "assistant_stream_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "assistant-stream"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "assistant_stream"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-assistant_stream"
+}
